@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": ".pantry-tmp",
-    "slug": ".pantry-tmp",
+    "name": "Pantry",
+    "slug": "pantry",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "pantrytmp",
+    "scheme": "pantry",
     "userInterfaceStyle": "automatic",
     "ios": {
       "icon": "./assets/expo.icon"

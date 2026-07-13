@@ -9,19 +9,40 @@ import { Platform } from 'react-native';
 
 export const Colors = {
   light: {
-    text: '#000000',
-    background: '#ffffff',
-    backgroundElement: '#F0F0F3',
-    backgroundSelected: '#E0E1E6',
-    textSecondary: '#60646C',
+    text: '#443E2B',
+    background: '#FFF5C9',
+    backgroundElement: '#FFFDF2',
+    backgroundSelected: '#FBEFC0',
+    textSecondary: '#8C8462',
   },
   dark: {
-    text: '#ffffff',
-    background: '#000000',
-    backgroundElement: '#212225',
-    backgroundSelected: '#2E3135',
-    textSecondary: '#B0B4BA',
+    text: '#F5F0E1',
+    background: '#211E16',
+    backgroundElement: '#2D2A1F',
+    backgroundSelected: '#3A3527',
+    textSecondary: '#B2A98C',
   },
+} as const;
+
+/**
+ * Brand / semantic accent colors, shared across light & dark. The app is themed around a
+ * warm cream (#FFF5C9); the interactive accents are a pastel trio, assigned by area:
+ *   purple = Stock / brand, green = grocery & "in-stock" positives, blue = the Assistant.
+ * Low/out stay warm (amber / coral) so warnings read against the cream.
+ */
+export const Accent = {
+  primary: '#8770D6', // pastel purple — Stock / brand
+  primaryOn: '#FFFFFF',
+  green: '#3DA679', // pastel green — grocery / positive actions
+  greenOn: '#FFFFFF',
+  blue: '#4E93D4', // pastel blue — Assistant
+  blueOn: '#FFFFFF',
+  lowBg: '#F7C97A',
+  lowOn: '#6E4A12',
+  lowText: '#B9821F',
+  outBg: '#F5A6AE',
+  outOn: '#7E1E27',
+  danger: '#E06A78',
 } as const;
 
 export type ThemeColor = keyof typeof Colors.light & keyof typeof Colors.dark;
